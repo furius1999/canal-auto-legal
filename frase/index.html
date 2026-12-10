@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La frase que para las estafas · Para imprimir · IA Sin Rollos</title>
+<meta name="description" content="Una hoja gratis para imprimir y dejar junto al teléfono de tus padres: la frase que para casi todas las estafas, las 4 señales y a quién llamar.">
+<link rel="icon" href="../brand/avatar.png">
+<style>
+  :root { --ink:#141414; --muted:#5b6472; --accent:#ffe500; --alert:#e5322d; --line:#d9dde3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#eef0f3; color:var(--ink); font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .bar { max-width:760px; margin:18px auto 0; padding:0 16px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+  .bar p { margin:0; color:var(--muted); font-size:15px; }
+  button { font:600 16px system-ui,sans-serif; padding:11px 18px; border-radius:10px; border:0; background:var(--ink); color:#fff; cursor:pointer; }
+  .hoja { max-width:760px; margin:14px auto 40px; background:#fff; padding:40px 44px; border-radius:6px; box-shadow:0 2px 14px rgba(0,0,0,.08); }
+  .tag { display:inline-block; background:var(--alert); color:#fff; font-weight:800; letter-spacing:.06em; font-size:14px; padding:5px 12px; border-radius:6px; }
+  h1 { font-size:34px; line-height:1.15; margin:14px 0 18px; }
+  .frase { border:4px solid var(--ink); border-radius:14px; padding:22px 24px; font-size:34px; font-weight:800; line-height:1.2; background:var(--accent); margin:0 0 8px; }
+  .nota { color:var(--muted); margin:0 0 26px; }
+  h2 { font-size:21px; margin:26px 0 10px; }
+  ol { margin:0; padding-left:24px; } ol li { margin:6px 0; }
+  .nunca { display:grid; grid-template-columns:1fr 1fr; gap:8px 18px; margin:0; padding:0; list-style:none; }
+  .nunca li::before { content:"✗ "; color:var(--alert); font-weight:800; }
+  .tel { display:grid; grid-template-columns:auto 1fr; gap:6px 16px; margin:0; }
+  .tel dt { font-weight:800; font-size:22px; } .tel dd { margin:0; align-self:center; }
+  .pie { margin-top:28px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  @media (max-width:560px){ .hoja{padding:26px 20px} h1{font-size:27px} .frase{font-size:26px} .nunca{grid-template-columns:1fr} }
+  @media print { body{background:#fff} .bar{display:none} .hoja{box-shadow:none;margin:0;max-width:none;padding:0} @page{margin:14mm} }
+</style>
+</head>
+<body>
+<div class="bar"><p>Imprímela y déjala junto al teléfono de tus padres o abuelos.</p><button onclick="window.print()">🖨 Imprimir</button></div>
+<article class="hoja">
+  <span class="tag">CONTRA LAS ESTAFAS</span>
+  <h1>Si te llaman o te escriben pidiendo dinero, datos o un código, di:</h1>
+  <p class="frase">«Ya te llamo yo, al número que tengo.»</p>
+  <p class="nota">Y cuelga. Tu banco, tu hijo o la Policía de verdad te dirán «claro». Un estafador hará lo que sea para que no cuelgues.</p>
+
+  <h2>Las 4 señales de casi todas las estafas</h2>
+  <ol>
+    <li><strong>Te contactan ellos</strong> (llamada, SMS, WhatsApp o alguien en tu puerta).</li>
+    <li><strong>Hay prisa:</strong> «hoy», «ahora», «o se bloquea tu cuenta».</li>
+    <li><strong>Te piden algo raro:</strong> un código, una transferencia, un Bizum, tus tarjetas o tu PIN.</li>
+    <li><strong>«No se lo cuentes a nadie».</strong></li>
+  </ol>
+
+  <h2>Nadie de verdad te pide esto</h2>
+  <ul class="nunca">
+    <li>Los códigos que te llegan por SMS</li>
+    <li>Tu PIN o tus contraseñas</li>
+    <li>Recoger tus tarjetas en casa</li>
+    <li>Mover tu dinero a una «cuenta segura»</li>
+    <li>Pagar para cobrar un premio</li>
+    <li>Pagar con tarjetas regalo</li>
+  </ul>
+
+  <h2>Si ya ha pasado</h2>
+  <dl class="tel">
+    <dt>Tu banco</dt><dd>Llama ya al número que viene detrás de tu tarjeta: cuanto antes, más fácil parar el dinero.</dd>
+    <dt>091 / 062</dt><dd>Policía Nacional / Guardia Civil, para denunciar.</dd>
+    <dt>017</dt><dd>INCIBE: ayuda gratis y confidencial con dudas de estafas y seguridad en internet.</dd>
+  </dl>
+
+  <div class="pie"><span>Hoja gratis de <strong>IA Sin Rollos</strong> · youtube.com/@IASinRollos21</span><span>Sin datos personales: no recogemos nada.</span></div>
+</article>
+</body>
+</html>
